@@ -1,2 +1,2 @@
 Welcome to the arduread00 wiki!
-![](https://github.com/JoshuaG12998/SeniorCapstone/blob/master/Document/Map.png)
+![](https://github.com/jordan13/finalcapstone/blob/master/Final-Capstone/week%207%20code.png)
